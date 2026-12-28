@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Study-javaScript</title>
+</head>
+
+<body>
+    <!-- string.js___// string concatination -->
+    <input type="text" id="username" placeholder="Enter your name">
+    <button id="formatBtn">Format Name</button>
+    <h2 id="result"></h2>
+    
+<!--  js code for string concatination -->    
+$("#formatBtn").on("click", function() {
+
+    const name = $("#username")
+        .val()
+        .trim()
+        .toUpperCase();
+
+    $("#result").text(name);
+
+}); -->
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.8.0/jquery.min.js"
+        integrity="sha512-Vj+43uBV94+GKe8IqFvfT2x/Vd2O0yvHHQYZ+ytfZi4vKhFv/t8kbcNHyFB+wOe0dL2Ka789NQQGINeVsFqlLw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+</body>
+ <script src="./basic/string.js"></script>
+</html>
